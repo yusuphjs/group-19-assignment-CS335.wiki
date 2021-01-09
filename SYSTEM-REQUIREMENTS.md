@@ -19,7 +19,7 @@
 |16|The system should allow customers to choose payment method or option|
 |17|The system should provide the customer with booking confirmation which contains the QR code and receipt|
 
-NON FUNCTIONAL REQUIREMENTS
+**NON FUNCTIONAL REQUIREMENTS**
 1. Usability: The system will be fully operational and in working conditions along with providing a user friendly interface for the users
 2. Speed: The system will allow customers to reserve tickets quickly
 3. Security: The system will contain security features in the form of username and password
