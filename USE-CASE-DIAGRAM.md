@@ -1,4 +1,4 @@
-**The system have the following cases(use case) base on the number of actor how operate/work with the system.**
+**The system have the following case(use case) base on the number of actor who operate/work with the system.**
 
 **1. The viewer/customer.**
 
